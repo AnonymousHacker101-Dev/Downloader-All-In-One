@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en" itemscope itemtype="http://schema.org/SoftwareApplication">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  
+  <title>CYBER X | Free 4K Video Downloader API & Tool (No Watermark)</title>
+  <meta name="description" content="The #1 Free Video Downloader & API. Save videos from TikTok (No Watermark), Instagram Reels, Facebook, and YouTube. Includes free Developer API." />
+  <meta name="keywords" content="tiktok downloader api, instagram reels api, video downloader source code, free rest api, cyber x, no watermark, mp4 converter" />
+  <meta name="author" content="CYBER X" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://xcyber.up.railway.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cyber X - Video Downloader & API" />
+  <meta property="og:description" content="Download HD videos instantly. Developers: Use our Free API." />
+  <meta property="og:image" content="https://cdn-icons-png.flaticon.com/512/2964/2964514.png" />
+  <meta property="og:url" content="https://xcyber.up.railway.app/" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Salar X Downloader",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "ratingCount": "14200" },
+    "featureList": "No Watermark, 4K Support, JSON API"
+  }
+  </script>
+
+  <style>
+    /* --- 1. PREMIUM CSS VARIABLES --- */
+    :root {
+      --bg-body: #F3F4F6;
+      --bg-card: #FFFFFF;
+      --text-main: #111827;
+      --text-sub: #6B7280;
+      --primary: #2563EB;
+      --primary-hover: #1D4ED8;
+      --border: #E5E7EB;
+      --code-bg: #F9FAFB;
+      --radius: 20px;
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    }
+
+    body.dark-mode {
+      --bg-body: #0B1120;
+      --bg-card: #1E293B;
+      --text-main: #F9FAFB;
+      --text-sub: #9CA3AF;
+      --border: #334155;
+      --code-bg: #0F172A;
+      --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; outline: none; }
+    
+    body {
+      background: var(--bg-body);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: background 0.3s, color 0.3s;
+      padding: 0 20px 60px;
+    }
+
+    .wrapper { width: 100%; max-width: 520px; margin-top: 40px; }
+
+    /* --- HEADER --- */
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+    .brand { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+    .brand span { color: var(--primary); }
+    .badge { font-size: 10px; background: var(--primary); color: #fff; padding: 4px 8px; border-radius: 20px; vertical-align: middle; margin-left: 8px; font-weight: 700; letter-spacing: 0.5px; }
+
+    .theme-btn { 
+      background: var(--bg-card); border: 1px solid var(--border); 
+      width: 44px; height: 44px; border-radius: 12px; 
+      display: flex; align-items: center; justify-content: center; 
+      cursor: pointer; color: var(--text-main); transition: 0.2s;
+    }
+    .theme-btn:hover { border-color: var(--primary); }
+
+    /* --- MAIN TOOL --- */
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .input-box { position: relative; margin-bottom: 16px; }
+    input {
+      width: 100%; padding: 18px 75px 18px 20px;
+      border-radius: 16px; border: 2px solid var(--border);
+      background: var(--bg-body); color: var(--text-main);
+      font-size: 16px; font-family: inherit; transition: 0.2s;
+    }
+    input:focus { border-color: var(--primary); background: var(--bg-card); }
+    
+    .paste-btn {
+      position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+      background: rgba(37, 99, 235, 0.1); color: var(--primary);
+      border: none; padding: 6px 12px; border-radius: 8px;
+      font-weight: 700; font-size: 12px; cursor: pointer; transition: 0.2s;
+    }
+    .paste-btn:hover { background: rgba(37, 99, 235, 0.2); }
+
+    .main-btn {
+      width: 100%; padding: 18px;
+      background: var(--primary); color: white;
+      border: none; border-radius: 16px;
+      font-size: 16px; font-weight: 700;
+      cursor: pointer; box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+      transition: transform 0.1s, opacity 0.2s;
+    }
+    .main-btn:active { transform: scale(0.98); }
+    .main-btn:disabled { opacity: 0.7; cursor: wait; }
+
+    /* --- RESULTS AREA --- */
+    #result { display: none; margin-top: 20px; border-top: 1px solid var(--border); padding-top: 20px; animation: fadeIn 0.3s; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+
+    .dl-item {
+      display: flex; justify-content: space-between; align-items: center;
+      background: var(--bg-body); padding: 16px; border-radius: 14px;
+      text-decoration: none; color: var(--text-main); margin-bottom: 10px;
+      font-weight: 600; border: 1px solid transparent; transition: 0.2s;
+    }
+    .dl-item:hover { border-color: var(--primary); background: var(--bg-card); }
+    .dl-tag { font-size: 11px; background: rgba(37, 99, 235, 0.1); color: var(--primary); padding: 4px 8px; border-radius: 6px; }
+
+    /* --- API DOCUMENTATION SECTION --- */
+    .api-section { margin-top: 30px; }
+    .section-title { font-size: 14px; font-weight: 700; color: var(--text-sub); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; }
+    
+    .api-card {
+      background: var(--bg-card); border-radius: var(--radius);
+      border: 1px solid var(--border); overflow: hidden;
+    }
+    .api-header {
+      padding: 15px 20px; border-bottom: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center;
+      background: var(--bg-body);
+    }
+    .badge-api { background: #10B981; color: white; font-size: 10px; padding: 3px 8px; border-radius: 4px; font-weight: 700; }
+    
+    .code-block {
+      padding: 20px; font-family: 'JetBrains Mono', monospace; font-size: 13px;
+      color: var(--text-main); line-height: 1.6; position: relative;
+    }
+    .method { color: #F59E0B; font-weight: 700; }
+    .url { color: var(--text-sub); word-break: break-all; }
+    
+    .copy-area { margin-top: 15px; display: flex; gap: 10px; }
+    .copy-btn {
+      flex: 1; background: var(--text-main); color: var(--bg-card);
+      border: none; padding: 10px; border-radius: 10px; font-weight: 600; font-size: 13px;
+      cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 8px;
+    }
+    .copy-btn:hover { opacity: 0.9; }
+
+    /* --- SOCIALS & FOOTER --- */
+    .social-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 25px; }
+    .s-btn {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px; border-radius: 14px; text-decoration: none;
+      font-size: 13px; font-weight: 600; color: white; transition: transform 0.1s;
+    }
+    .s-btn:active { transform: scale(0.98); }
+    .tg { background: #229ED9; }
+    .wa { background: #25D366; }
+
+    .seo-text { margin-top: 50px; text-align: center; color: var(--text-sub); font-size: 12px; line-height: 1.6; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .seo-text strong { color: var(--text-main); }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    
+    <header>
+      <div class="brand">SALAR <span>X</span> <span class="badge">PRO</span></div>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle Dark Mode">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9 9-4.03 9-9c0-.46-.04-.92-.1-1.36-.98 1.37-2.58 2.26-4.4 2.26-3.03 0-5.5-2.47-5.5-5.5 0-1.82.89-3.42 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/></svg>
+      </button>
+    </header>
+
+    <main class="card">
+      <div class="input-box">
+        <input type="text" id="urlInput" placeholder="Paste video link here..." autocomplete="off">
+        <button class="paste-btn" onclick="pasteUrl()">PASTE</button>
+      </div>
+
+      <button class="main-btn" onclick="fetchVideo()" id="dlBtn">Download Video</button>
+
+      <div id="result"></div>
+
+      <div class="social-row">
+        <a href="https://i.ibb.co/s93hw1ZC/BIO-Pic2.jpg" target="_blank" class="s-btn tg">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/></svg> Telegram
+        </a>
+        <a href="https://whatsapp.com/channel/0029VbBhNn1KgsNr47ZTsg1C" target="_blank" class="s-btn wa">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.969.585 1.909.894 3.056.894 3.197 0 5.77-2.585 5.77-5.766-.002-3.18-2.575-5.761-6.03-5.081zm9.761 5.795c0 4.813-3.91 8.723-8.724 8.723-1.547 0-3.036-.401-4.329-1.156l-4.741 1.244 1.265-4.62c-.886-1.423-1.36-3.094-1.36-4.832 0-4.825 3.926-8.736 8.774-8.736 4.826 0 8.747 3.925 8.747 8.736h3.668z"/></svg> WhatsApp
+        </a>
+      </div>
+    </main>
+
+    <section class="api-section">
+      <div class="section-title">⚡ Developer API</div>
+      
+      <div class="api-card">
+        <div class="api-header">
+          <span style="font-weight:700; font-size:13px;">GET Request</span>
+          <span class="badge-api">FREE TIER</span>
+        </div>
+        
+        <div class="code-block">
+          <div>
+            <span class="method">GET</span> 
+            <span class="url">/api/video-data?url={VIDEO_URL}</span>
+          </div>
+          
+          <div class="copy-area">
+            <button class="copy-btn" onclick="copyApi()" id="copyBtn">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+              Copy Endpoint
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <article class="seo-text">
+      <p>
+        <strong>Salar X</strong> is the ultimate tool for social media users and developers. 
+        Download videos from <strong>TikTok (No Watermark)</strong>, Instagram, Facebook, and Twitter. 
+        Developers can use our <strong>Rest API</strong> to build their own saver applications freely.
+      </p>
+    </article>
+
+  </div>
+
+  <script>
+    const API_BASE = window.location.origin + "/api/video-data?url=";
+
+    // --- 1. THEME LOGIC ---
+    if (localStorage.getItem('theme') === 'dark') document.body.classList.add('dark-mode');
+
+    function toggleTheme() {
+      document.body.classList.toggle('dark-mode');
+      localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+    }
+
+    // --- 2. PASTE LOGIC ---
+    async function pasteUrl() {
+      try {
+        const text = await navigator.clipboard.readText();
+        document.getElementById('urlInput').value = text;
+      } catch { alert("Please manually paste the link."); }
+    }
+
+    // --- 3. COPY API LOGIC ---
+    function copyApi() {
+      const url = API_BASE + "https://tiktok.com/...";
+      navigator.clipboard.writeText(url).then(() => {
+        const btn = document.getElementById('copyBtn');
+        const original = btn.innerHTML;
+        
+        btn.innerHTML = "✅ Copied!";
+        btn.style.background = "#10B981";
+        
+        setTimeout(() => {
+          btn.innerHTML = original;
+          btn.style.background = "";
+        }, 2000);
+      });
+    }
+
+    // --- 4. DOWNLOAD LOGIC ---
+    async function fetchVideo() {
+      const url = document.getElementById('urlInput').value.trim();
+      const btn = document.getElementById('dlBtn');
+      const res = document.getElementById('result');
+
+      if (!url) return alert("Please enter a valid URL");
+
+      btn.disabled = true;
+      btn.innerText = "Processing...";
+      res.style.display = "none";
+
+      try {
+        const req = await fetch(`/api/video-data?url=${encodeURIComponent(url)}`);
+        const data = await req.json();
+
+        if (data.error) throw new Error(data.error);
+
+        let html = '';
+        
+        if (data.best?.url) {
+          html += `<a href="${data.best.url}" class="dl-item" download target="_blank">
+            <span>Download Video</span> <span class="dl-tag">${data.best.quality || 'HD'}</span>
+          </a>`;
+        }
+
+        if (data.best?.audio) {
+          html += `<a href="${data.best.audio}" class="dl-item" download target="_blank">
+            <span>Download Audio</span> <span class="dl-tag">MP3</span>
+          </a>`;
+        }
+
+        res.innerHTML = html || '<div style="text-align:center; color:#EF4444; font-size:13px;">No media found.</div>';
+        res.style.display = "block";
+
+      } catch (e) {
+        res.innerHTML = `<div style="text-align:center; color:#EF4444; font-size:13px;">${e.message}</div>`;
+        res.style.display = "block";
+      } finally {
+        btn.disabled = false;
+        btn.innerText = "Download Video";
+      }
+    }
+  </script>
+</body>
+  </html>
